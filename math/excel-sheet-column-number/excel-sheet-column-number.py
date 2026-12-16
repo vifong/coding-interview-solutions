@@ -5,7 +5,7 @@ import string
 
 class Solution:
     def title_to_number(self, column_title: str) -> int:
-        CHAR_MAP = { ch: ord(ch) - ord("A") + 1 for ch in list(string.ascii_uppercase)}
+        CHAR_MAP = { ch: ord(ch) - ord("A") + 1 for ch in string.ascii_uppercase}
 
         output = 0
         k = len(column_title)
