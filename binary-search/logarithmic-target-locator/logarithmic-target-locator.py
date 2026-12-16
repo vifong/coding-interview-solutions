@@ -14,13 +14,16 @@ class Solution:
 
         while start <= end:
             mid = (start + end) // 2
+            # search left side
             if nums[mid] > target:
                 end = mid - 1
+            # search right side
             elif nums[mid] < target:
                 start = mid + 1
+            # match
             else:
                 return mid
-                
+
         return -1
 
     def _recursive_search(self, nums: List[int], start: int, end: int, target: int) -> int:
@@ -30,10 +33,10 @@ class Solution:
         mid = (start + end) // 2
         # search left side
         if nums[mid] > target:
-            return self._search(nums, start, mid - 1, target)
+            return self._recursive_search(nums, start, mid - 1, target)
         # search right side
         elif nums[mid] < target:
-            return self._search(nums, mid + 1, end, target)
+            return self._recursive_search(nums, mid + 1, end, target)
         # match
         else:
             return mid
