@@ -1,7 +1,7 @@
 # Averages of Subarrays of Size K (Sliding window, Easy)
 # https://firecode.io/problems/py/averages-of-subarrays-of-size-k?ref=gh
 
-from typing import List, Mapping
+from typing import List
 
 class Solution:
     def averages(self, arr: List[int], k: int) -> List[float]:
