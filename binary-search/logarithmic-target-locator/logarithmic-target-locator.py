@@ -5,9 +5,25 @@ from typing import List
 
 class Solution:
     def search(self, nums: List[int], target: int) -> int:
-        return self._search(nums, 0, len(nums) - 1, target)
+        # return self._recursive_search(nums, 0, len(nums) - 1, target)
+        return self._iterative_search(nums, target)
 
-    def _search(self, nums: List[int], start: int, end: int, target: int):
+    def _iterative_search(self, nums: List[int], target: int) -> int:
+        start = 0
+        end = len(nums) - 1
+
+        while start <= end:
+            mid = (start + end) // 2
+            if nums[mid] > target:
+                end = mid - 1
+            elif nums[mid] < target:
+                start = mid + 1
+            else:
+                return mid
+                
+        return -1
+
+    def _recursive_search(self, nums: List[int], start: int, end: int, target: int) -> int:
         if start > end:
             return -1
 
