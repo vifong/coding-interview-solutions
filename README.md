@@ -5,6 +5,7 @@
 | Problem | Pattern | Difficulty | Language | Solution |
 |---|---|---|---|---|
 | [Two Sum](https://firecode.io/solutions/two-sum?ref=gh) | Array | Easy | Python | [two-sum.py](array/two-sum/two-sum.py) |
+| [Binary Search](https://firecode.io/problems/py/logarithmic-target-locator?ref=gh) | Binary search | Easy | Python | [logarithmic-target-locator.py](binary-search/logarithmic-target-locator/logarithmic-target-locator.py) |
 | [Pascal's Triangle](https://firecode.io/problems/py/pascals-triangle?ref=gh) | Dynamic programming | Easy | Python | [pascals-triangle.py](dynamic-programming/pascals-triangle/pascals-triangle.py) |
 | [Excel Sheet Column Number](https://firecode.io/problems/py/excel-sheet-column-number?ref=gh) | Math | Easy | Python | [excel-sheet-column-number.py](math/excel-sheet-column-number/excel-sheet-column-number.py) |
 | [Averages of Subarrays of Size K](https://firecode.io/firelogs/problems/110-average-of-contiguous-subarrays?ref=gh) | Sliding window | Easy | Python | [averages-of-subarrays-of-size-k.py](sliding-window/averages-of-subarrays-of-size-k/averages-of-subarrays-of-size-k.py) |
