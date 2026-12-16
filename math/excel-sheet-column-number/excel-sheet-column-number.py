@@ -9,9 +9,10 @@ class Solution:
 
         output = 0
         k = len(column_title)
-        for base in range(k):
-            ndx = k - base - 1
-            char = column_title[ndx]
+        base = 0
+        for i in range(k - 1, -1, -1):
+            char = column_title[i]
             output += (26 ** base) * CHAR_MAP[char]
+            base += 1
 
         return output
