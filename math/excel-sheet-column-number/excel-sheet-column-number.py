@@ -8,11 +8,10 @@ class Solution:
         CHAR_MAP = { ch: ord(ch) - ord("A") + 1 for ch in string.ascii_uppercase}
 
         output = 0
-        k = len(column_title)
-        base = 0
-        for i in range(k - 1, -1, -1):
+        exp = 0
+        for i in range(len(column_title) - 1, -1, -1):
             char = column_title[i]
-            output += (26 ** base) * CHAR_MAP[char]
-            base += 1
+            output += (26 ** exp) * CHAR_MAP[char]
+            exp += 1
 
         return output
