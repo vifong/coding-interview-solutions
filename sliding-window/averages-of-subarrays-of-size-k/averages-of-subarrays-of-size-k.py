@@ -9,17 +9,14 @@ class Solution:
         def avg(window_sum):
             return window_sum / k
 
-        window_sum = 0
-        for i in range(k):
-            window_sum += arr[i]
-        
-        averages = [avg(window_sum)]
-
-        window_start = 0
-        for window_end in range(k, len(arr)):
-            window_sum -= arr[window_start]
-            window_sum += arr[window_end]
-            averages.append(avg(window_sum))
-            window_start += 1
-
-        return averages
+        avgs = []
+        window_sum = 0.0
+        start = 0
+        for end in range(len(arr)):
+            window_sum += arr[end]
+            # Reached the end of the window -> compute avg and slide window
+            if end - start + 1 == k:
+                avgs.append(avg(window_sum))
+                window_sum -= arr[start]
+                start += 1
+        return avgs
