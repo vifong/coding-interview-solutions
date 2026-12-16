@@ -5,15 +5,20 @@ from typing import List
 
 class Solution:
     def max_sum(self, arr: List[int], k: int) -> int:
-
+        # Initial window sum
         window_sum = 0
-        for i in range(0, k):
+        for i in range(k):
             window_sum += arr[i]
-        largest_sum = window_sum
 
-        for i in range(len(arr) - k):
-            window_sum = window_sum - arr[i] + arr[i+k]
-            if window_sum > largest_sum:
-                largest_sum = window_sum
+        max_sum = window_sum
+
+        left = 0
+        for right in range(k, len(arr)):
+            window_sum -= arr[left]
+            window_sum += arr[right]
+            left += 1
+            # Keep track of max
+            if window_sum > max_sum:
+                max_sum = window_sum
         
-        return largest_sum
+        return max_sum
