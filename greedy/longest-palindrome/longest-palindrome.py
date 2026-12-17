@@ -8,21 +8,21 @@ class Solution:
         # Keep a Counter of char -> frequency
         # Even counts -> char can be on both sides
         # Odds counts that are >1 can be split into evens with 1 remainder
-        # Remainder counts -> can only have one remainder char, for the middle slot 
+        # There can be only 1 remainder for the middle slot
         # We only need the length
         # longest_palindrome = num_evens + (1 if there's an odd, or 0 of no odds)
 
         counts = Counter(s)
-        pairs = 0
-        middle = False
+        evens = 0
+        has_odd = False
 
         for char, count in counts.items():
             # even
             if count % 2 == 0:
-                pairs += count
+                evens += count
             # odd
             else:
-                pairs += count - 1 
-                middle = True
+                evens += count - 1 
+                has_odd = True
         
-        return pairs + (1 if middle else 0)
+        return evens + (1 if has_odd else 0)
