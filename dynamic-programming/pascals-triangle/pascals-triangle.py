@@ -5,21 +5,11 @@ from typing import List
 
 class Solution:
     def generate(self, num_rows: int) -> List[List[int]]:
-        # The size of the bottom row is equal to `num_rows`
-        # The first and last value in a row is always 1
-        # Otherwise, pt[i][j] = pt[i-1][j] + pt[i-1][j-1]
-
-        pt = []
+        triangle = []
         for i in range(num_rows):
-            if i == 0:
-                pt.append([1])
-            else:
-                row = []
-                for j in range(0, i + 1):
-                    if j in [0, i]:
-                        row.append(1)
-                    else:
-                        row.append(pt[i - 1][j] + pt[i - 1][j - 1])
-                pt.append(row)
-
-        return pt
+            row = [1] * (i + 1)
+            for j in range(1, i):
+                row[j] = triangle[i - 1][j - 1] + triangle[i - 1][j]
+            triangle.append(row)
+            
+        return triangle
