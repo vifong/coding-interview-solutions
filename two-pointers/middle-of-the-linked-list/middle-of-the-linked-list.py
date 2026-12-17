@@ -7,15 +7,9 @@ from ListNode import ListNode
 class Solution:
     def middle_node(self, head: Optional[ListNode]) -> Optional[ListNode]:
         # fast & slow pointers
-        slow = head.next
+        slow = head
+        fast = head 
         
-        if not slow:
-            return head
-
-        fast = head.next.next
-        if not fast:
-            return head.next
-
         while fast and fast.next:
             slow = slow.next
             fast = fast.next.next
