@@ -7,6 +7,7 @@
 | [Two Sum](https://firecode.io/solutions/two-sum?ref=gh) | Array | Easy | Python | [two-sum.py](array/two-sum/two-sum.py) |
 | [Binary Search](https://firecode.io/problems/py/logarithmic-target-locator?ref=gh) | Binary search | Easy | Python | [logarithmic-target-locator.py](binary-search/logarithmic-target-locator/logarithmic-target-locator.py) |
 | [Pascal's Triangle](https://firecode.io/problems/py/pascals-triangle?ref=gh) | Dynamic programming | Easy | Python | [pascals-triangle.py](dynamic-programming/pascals-triangle/pascals-triangle.py) |
+| [Maximum Depth of Binary Tree](https://firecode.io/firelogs/problems/251-max-depth-of-binary-tree?ref=gh) | Graph traversal | Easy | Python | [maximum-depth-of-binary-tree.py](graph-traversal/maximum-depth-of-binary-tree/maximum-depth-of-binary-tree.py) |
 | [Longest Palindrome](https://firecode.io/problems/py/longest-palindrome?ref=gh) | Greedy | Easy | Python | [longest-palindrome.py](greedy/longest-palindrome/longest-palindrome.py) |
 | [Excel Sheet Column Number](https://firecode.io/problems/py/excel-sheet-column-number?ref=gh) | Math | Easy | Python | [excel-sheet-column-number.py](math/excel-sheet-column-number/excel-sheet-column-number.py) |
 | [Size of Binary Tree](https://firecode.io/firelogs/problems/33-find-the-size-of-the-binary-tree?ref=gh) | Recursion | Easy | Python | [size-of-binary-tree.py](recursion/size-of-binary-tree/size-of-binary-tree.py) |
