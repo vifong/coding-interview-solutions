@@ -13,5 +13,6 @@
 | [Size of Binary Tree](https://firecode.io/firelogs/problems/33-find-the-size-of-the-binary-tree?ref=gh) | Recursion | Easy | Python | [size-of-binary-tree.py](recursion/size-of-binary-tree/size-of-binary-tree.py) |
 | [Averages of Subarrays of Size K](https://firecode.io/firelogs/problems/110-average-of-contiguous-subarrays?ref=gh) | Sliding window | Easy | Python | [averages-of-subarrays-of-size-k.py](sliding-window/averages-of-subarrays-of-size-k/averages-of-subarrays-of-size-k.py) |
 | [Maximum Sum Subarray of Size K](https://firecode.io/firelogs/problems/111-maximum-sum-sub-array-of-size-k?ref=gh) | Sliding window | Easy | Python | [maximum-sum-subarray-of-size-k.py](sliding-window/maximum-sum-subarray-of-size-k/maximum-sum-subarray-of-size-k.py) |
+| [Valid Palindrome](https://firecode.io/firelogs/problems/272-ascii-palindrome-checker?ref=gh) | Two pointers | Easy | Python | [valid-palindrome.py](two-pointers/valid-palindrome/valid-palindrome.py) |
 
 <sub>Problems sourced from [Firecode](https://firecode.io/?ref=gh)</sub>
