@@ -9,11 +9,13 @@ class Solution:
         if len(nums) < 2:
             return nums
 
+        j = 0
         for i in range(len(nums) - 1):
             if nums[i] != 0:
                 continue
             
-            j = i + 1
+            if j == 0:
+                j = i + 1
             while j < len(nums) and nums[j] == 0:
                 j += 1
             if j < len(nums) and nums[j] != 0:
