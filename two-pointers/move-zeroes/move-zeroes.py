@@ -9,17 +9,17 @@ class Solution:
         if len(nums) < 2:
             return nums
 
-        j = 0
+        nextNonZero = None
         for i in range(len(nums) - 1):
             if nums[i] != 0:
                 continue
             
-            if j == 0:
-                j = i + 1
-            while j < len(nums) and nums[j] == 0:
-                j += 1
-            if j < len(nums) and nums[j] != 0:
-                nums[i] = nums[j]
-                nums[j] = 0
+            if not nextNonZero:
+                nextNonZero = i + 1
+            while nextNonZero < len(nums) and nums[nextNonZero] == 0:
+                nextNonZero += 1
+            if nextNonZero < len(nums) and nums[nextNonZero] != 0:
+                nums[i] = nums[nextNonZero]
+                nums[nextNonZero] = 0
 
         return nums
