@@ -9,6 +9,7 @@
 | [Pascal's Triangle](https://firecode.io/problems/py/pascals-triangle?ref=gh) | Dynamic programming | Easy | Python | [pascals-triangle.py](dynamic-programming/pascals-triangle/pascals-triangle.py) |
 | [Longest Palindrome](https://firecode.io/problems/py/longest-palindrome?ref=gh) | Greedy | Easy | Python | [longest-palindrome.py](greedy/longest-palindrome/longest-palindrome.py) |
 | [Excel Sheet Column Number](https://firecode.io/problems/py/excel-sheet-column-number?ref=gh) | Math | Easy | Python | [excel-sheet-column-number.py](math/excel-sheet-column-number/excel-sheet-column-number.py) |
+| [Size of Binary Tree](https://firecode.io/firelogs/problems/33-find-the-size-of-the-binary-tree?ref=gh) | Recursion | Easy | Python | [size-of-binary-tree.py](recursion/size-of-binary-tree/size-of-binary-tree.py) |
 | [Averages of Subarrays of Size K](https://firecode.io/firelogs/problems/110-average-of-contiguous-subarrays?ref=gh) | Sliding window | Easy | Python | [averages-of-subarrays-of-size-k.py](sliding-window/averages-of-subarrays-of-size-k/averages-of-subarrays-of-size-k.py) |
 | [Maximum Sum Subarray of Size K](https://firecode.io/firelogs/problems/111-maximum-sum-sub-array-of-size-k?ref=gh) | Sliding window | Easy | Python | [maximum-sum-subarray-of-size-k.py](sliding-window/maximum-sum-subarray-of-size-k/maximum-sum-subarray-of-size-k.py) |
 
