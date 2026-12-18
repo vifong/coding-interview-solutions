@@ -9,10 +9,9 @@ class Solution:
         right_sum = sum(nums)
 
         for i in range(len(nums)):
+            right_sum -= nums[i]
             if i > 0:
                 left_sum += nums[i-1]
-            if i < len(nums):
-                right_sum -= nums[i]
             if left_sum == right_sum:
                 return i
 
