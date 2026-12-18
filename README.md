@@ -10,6 +10,7 @@
 | [Maximum Depth of Binary Tree](https://firecode.io/firelogs/problems/251-max-depth-of-binary-tree?ref=gh) | Graph traversal | Easy | Python | [maximum-depth-of-binary-tree.py](graph-traversal/maximum-depth-of-binary-tree/maximum-depth-of-binary-tree.py) |
 | [Longest Palindrome](https://firecode.io/problems/py/longest-palindrome?ref=gh) | Greedy | Easy | Python | [longest-palindrome.py](greedy/longest-palindrome/longest-palindrome.py) |
 | [Excel Sheet Column Number](https://firecode.io/problems/py/excel-sheet-column-number?ref=gh) | Math | Easy | Python | [excel-sheet-column-number.py](math/excel-sheet-column-number/excel-sheet-column-number.py) |
+| [Find Pivot Index](https://firecode.io/problems/py/find-pivot-index?ref=gh) | Prefix sum | Easy | Python | [find-pivot-index.py](prefix-sum/find-pivot-index/find-pivot-index.py) |
 | [Power of Two](https://firecode.io/problems/py/power-of-two?ref=gh) | Recursion | Easy | Python | [power-of-two.py](recursion/power-of-two/power-of-two.py) |
 | [Size of Binary Tree](https://firecode.io/firelogs/problems/33-find-the-size-of-the-binary-tree?ref=gh) | Recursion | Easy | Python | [size-of-binary-tree.py](recursion/size-of-binary-tree/size-of-binary-tree.py) |
 | [Averages of Subarrays of Size K](https://firecode.io/firelogs/problems/110-average-of-contiguous-subarrays?ref=gh) | Sliding window | Easy | Python | [averages-of-subarrays-of-size-k.py](sliding-window/averages-of-subarrays-of-size-k/averages-of-subarrays-of-size-k.py) |
