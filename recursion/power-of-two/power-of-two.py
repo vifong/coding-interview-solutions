@@ -3,9 +3,6 @@
 
 class Solution:
     def is_power_of_two(self, n: int) -> bool:
-        if n <= 0:
+        if n < 1:
             return False
-        
-        minus_one = n - 1
-        cleared = n & minus_one
-        return cleared == 0
+        return (n - 1 & n) == 0
