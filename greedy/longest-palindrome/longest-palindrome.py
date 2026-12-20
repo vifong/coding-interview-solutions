@@ -11,7 +11,7 @@ class Solution:
         counts = Counter(s)
 
         for char, count in counts.items():
-            pairs += int(count / 2)
+            pairs += count // 2
             if count % 2 == 1:
                 has_odd = True
             
