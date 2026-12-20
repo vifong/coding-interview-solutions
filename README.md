@@ -17,6 +17,7 @@
 | [Averages of Subarrays of Size K](https://firecode.io/firelogs/problems/110-average-of-contiguous-subarrays?ref=gh) | Sliding window | Easy | Python | [averages-of-subarrays-of-size-k.py](sliding-window/averages-of-subarrays-of-size-k/averages-of-subarrays-of-size-k.py) |
 | [Contains Duplicate II](https://firecode.io/problems/py/contains-duplicate-ii?ref=gh) | Sliding window | Easy | Python | [contains-duplicate-ii.py](sliding-window/contains-duplicate-ii/contains-duplicate-ii.py) |
 | [Maximum Sum Subarray of Size K](https://firecode.io/firelogs/problems/111-maximum-sum-sub-array-of-size-k?ref=gh) | Sliding window | Easy | Python | [maximum-sum-subarray-of-size-k.py](sliding-window/maximum-sum-subarray-of-size-k/maximum-sum-subarray-of-size-k.py) |
+| [Meeting Rooms](https://firecode.io/problems/py/meeting-rooms?ref=gh) | Sorting | Easy | Python | [meeting-rooms.py](sorting/meeting-rooms/meeting-rooms.py) |
 | [Middle of the Linked List](https://firecode.io/problems/py/middle-of-the-linked-list?ref=gh) | Two pointers | Easy | Python | [middle-of-the-linked-list.py](two-pointers/middle-of-the-linked-list/middle-of-the-linked-list.py) |
 | [Move Zeroes](https://firecode.io/problems/py/move-zeroes?ref=gh) | Two pointers | Easy | Python | [move-zeroes.py](two-pointers/move-zeroes/move-zeroes.py) |
 | [Valid Palindrome](https://firecode.io/firelogs/problems/272-ascii-palindrome-checker?ref=gh) | Two pointers | Easy | Python | [valid-palindrome.py](two-pointers/valid-palindrome/valid-palindrome.py) |
