@@ -10,8 +10,5 @@ class Solution:
         if not root:
             return None
 
-        self.mirror_tree(root.left)
-        self.mirror_tree(root.right)
-
-        root.left, root.right = root.right, root.left
+        root.left, root.right = self.mirror_tree(root.right), self.mirror_tree(root.left)
         return root
