@@ -6,7 +6,7 @@ from collections import defaultdict
 
 class Solution:
     def contains_nearby_duplicate(self, nums: List[int], k: int) -> bool:
-        # sliding window, keep track of a char counter map
+        # sliding window, keep track of a value counter map
         window_counts = defaultdict(int)
         window_start = 0
         for window_end in range(len(nums)):
