@@ -9,6 +9,7 @@
 | [Binary Search](https://firecode.io/problems/py/logarithmic-target-locator?ref=gh) | Binary search | Easy | Python | [logarithmic-target-locator.py](binary-search/logarithmic-target-locator/logarithmic-target-locator.py) |
 | [Pascal's Triangle](https://firecode.io/problems/py/pascals-triangle?ref=gh) | Dynamic programming | Easy | Python | [pascals-triangle.py](dynamic-programming/pascals-triangle/pascals-triangle.py) |
 | [Maximum Depth of Binary Tree](https://firecode.io/firelogs/problems/251-max-depth-of-binary-tree?ref=gh) | Graph traversal | Easy | Python | [maximum-depth-of-binary-tree.py](graph-traversal/maximum-depth-of-binary-tree/maximum-depth-of-binary-tree.py) |
+| [Same Tree](https://firecode.io/firelogs/problems/247-tree-structure-equality-check?ref=gh) | Graph traversal | Easy | Python | [same-tree.py](graph-traversal/same-tree/same-tree.py) |
 | [Longest Palindrome](https://firecode.io/problems/py/longest-palindrome?ref=gh) | Greedy | Easy | Python | [longest-palindrome.py](greedy/longest-palindrome/longest-palindrome.py) |
 | [Excel Sheet Column Number](https://firecode.io/problems/py/excel-sheet-column-number?ref=gh) | Math | Easy | Python | [excel-sheet-column-number.py](math/excel-sheet-column-number/excel-sheet-column-number.py) |
 | [Find Pivot Index](https://firecode.io/problems/py/find-pivot-index?ref=gh) | Prefix sum | Easy | Python | [find-pivot-index.py](prefix-sum/find-pivot-index/find-pivot-index.py) |
