@@ -8,10 +8,10 @@ class Solution:
         # sort by ascending start time
         # if interval[i]'s end time is greater than interval[i + 1]'s start time, then it's False
 
-        intervals.sort(key=lambda interval: interval[0])
+        sorted_intervals = sorted(intervals, key=lambda interval: interval[0])
 
-        for i in range(len(intervals) - 1):
-            if intervals[i][1] > intervals[i + 1][0]:
+        for i in range(len(sorted_intervals) - 1):
+            if sorted_intervals[i][1] > sorted_intervals[i + 1][0]:
                 return False
 
         return True
