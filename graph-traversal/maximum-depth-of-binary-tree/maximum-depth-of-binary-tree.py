@@ -9,4 +9,7 @@ class Solution:
         if not root:
             return 0
 
-        return max(self.max_depth(root.left) + 1, self.max_depth(root.right) + 1)
+        left_depth = self.max_depth(root.left) + 1
+        right_depth = self.max_depth(root.right) + 1
+
+        return max(left_depth, right_depth)
