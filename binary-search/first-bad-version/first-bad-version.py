@@ -42,7 +42,7 @@ class Solution:
         is_bad = self.is_bad_version(mid)
         # if already bad, search left
         if is_bad:
-            # first bad version is at the end of the range
+            # if there is no more left, then we found the first bad version
             if lo == mid:    
                 return mid
             else:
