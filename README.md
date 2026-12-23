@@ -7,6 +7,7 @@
 | [Best Time to Buy and Sell Stock](https://firecode.io/solutions/best-time-to-buy-and-sell-stock?ref=gh) | Array | Easy | Python | [best-time-to-buy-and-sell-stock.py](array/best-time-to-buy-and-sell-stock/best-time-to-buy-and-sell-stock.py) |
 | [Two Sum](https://firecode.io/solutions/two-sum?ref=gh) | Array | Easy | Python | [two-sum.py](array/two-sum/two-sum.py) |
 | [Binary Search](https://firecode.io/problems/py/logarithmic-target-locator?ref=gh) | Binary search | Easy | Python | [logarithmic-target-locator.py](binary-search/logarithmic-target-locator/logarithmic-target-locator.py) |
+| [First Bad Version](https://firecode.io/problems/py/first-bad-version?ref=gh) | Binary search | Easy | Python | [first-bad-version.py](binary-search/first-bad-version/first-bad-version.py) |
 | [Climbing Stairs](https://firecode.io/firelogs/problems/217-step-combinations-to-reach-the-summit?ref=gh) | Dynamic programming | Easy | Python | [climbing-stairs.py](dynamic-programming/climbing-stairs/climbing-stairs.py) |
 | [Pascal's Triangle](https://firecode.io/problems/py/pascals-triangle?ref=gh) | Dynamic programming | Easy | Python | [pascals-triangle.py](dynamic-programming/pascals-triangle/pascals-triangle.py) |
 | [Maximum Depth of Binary Tree](https://firecode.io/firelogs/problems/251-max-depth-of-binary-tree?ref=gh) | Graph traversal | Easy | Python | [maximum-depth-of-binary-tree.py](graph-traversal/maximum-depth-of-binary-tree/maximum-depth-of-binary-tree.py) |
