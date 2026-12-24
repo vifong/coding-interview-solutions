@@ -10,6 +10,7 @@
 | [First Bad Version](https://firecode.io/problems/py/first-bad-version?ref=gh) | Binary search | Easy | Python | [first-bad-version.py](binary-search/first-bad-version/first-bad-version.py) |
 | [Climbing Stairs](https://firecode.io/firelogs/problems/217-step-combinations-to-reach-the-summit?ref=gh) | Dynamic programming | Easy | Python | [climbing-stairs.py](dynamic-programming/climbing-stairs/climbing-stairs.py) |
 | [Pascal's Triangle](https://firecode.io/problems/py/pascals-triangle?ref=gh) | Dynamic programming | Easy | Python | [pascals-triangle.py](dynamic-programming/pascals-triangle/pascals-triangle.py) |
+| [Balanced Binary Tree](https://firecode.io/problems/py/balanced-binary-tree?ref=gh) | Graph traversal | Easy | Python | [balanced-binary-tree.py](graph-traversal/balanced-binary-tree/balanced-binary-tree.py) |
 | [Maximum Depth of Binary Tree](https://firecode.io/firelogs/problems/251-max-depth-of-binary-tree?ref=gh) | Graph traversal | Easy | Python | [maximum-depth-of-binary-tree.py](graph-traversal/maximum-depth-of-binary-tree/maximum-depth-of-binary-tree.py) |
 | [Same Tree](https://firecode.io/firelogs/problems/247-tree-structure-equality-check?ref=gh) | Graph traversal | Easy | Python | [same-tree.py](graph-traversal/same-tree/same-tree.py) |
 | [Longest Palindrome](https://firecode.io/problems/py/longest-palindrome?ref=gh) | Greedy | Easy | Python | [longest-palindrome.py](greedy/longest-palindrome/longest-palindrome.py) |
