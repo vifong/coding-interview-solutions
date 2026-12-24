@@ -3,22 +3,16 @@
 
 class Solution:
     def add_strings(self, num1: str, num2: str) -> str:
-        exponent = 0
-        i1, i2 = len(num1) - 1, len(num2) - 1
-
-        result = ""
+        list1, list2 = list(num1), list(num2)
+        digits = []
         carry = 0
-        while i1 >= 0 or i2 >= 0:
-            digit1 = int(num1[i1]) if i1 >= 0 else 0
-            digit2 = int(num2[i2]) if i2 >= 0 else 0
 
+        while list1 or list2 or carry:
+            digit1 = int(list1.pop()) if list1 else 0
+            digit2 = int(list2.pop()) if list2 else 0
             subtotal = digit1 + digit2 + carry
-            result += str(subtotal % 10)
+            digit = subtotal % 10
             carry = subtotal // 10
-            i1 -= 1
-            i2 -= 1
+            digits.append(str(digit))
 
-        result = result[::-1]
-        if carry > 0:
-            result = str(carry ) + result
-        return result
+        return "".join(reversed(digits))
