@@ -5,17 +5,16 @@ from typing import List
 
 class Solution:
     def max_sum(self, arr: List[int], k: int) -> int:
-        largest_sum = float('-inf')
-
+        max_sum = float("-inf")
         window_sum = 0
         window_start = 0
+
         for window_end in range(len(arr)):
             window_sum += arr[window_end]
 
-            # max window size
-            if window_end - window_start + 1 == k:
-                largest_sum = max(largest_sum, window_sum)
+            if (window_end - window_start + 1) == k:
+                max_sum = max(max_sum, window_sum)
                 window_sum -= arr[window_start]
                 window_start += 1
 
-        return largest_sum
+        return max_sum
