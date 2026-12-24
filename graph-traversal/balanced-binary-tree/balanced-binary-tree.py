@@ -15,6 +15,6 @@ class Solution:
         is_left_balanced, left_height = self._is_balanced(root.left)
         is_right_balanced, right_height = self._is_balanced(root.right)
 
-        is_balanced = is_left_balanced and is_right_balanced and abs(left_height - right_height) <= 1
+        is_tree_balanced = is_left_balanced and is_right_balanced and abs(left_height - right_height) <= 1
         height = 1 + max(left_height, right_height)
-        return is_balanced, height
+        return is_tree_balanced, height
