@@ -11,9 +11,10 @@ class Solution:
 
         if (first_tree and not second_tree) or (not first_tree and second_tree):
             return False
-        
-        return (
-            first_tree.data == second_tree.data and 
-            self.is_same_tree(first_tree.left, second_tree.left) and 
-            self.is_same_tree(first_tree.right, second_tree.right)
-        )
+            
+        if first_tree.data != second_tree.data:
+            return False
+
+        left_same = self.is_same_tree(first_tree.left, second_tree.left)
+        right_same = self.is_same_tree(first_tree.right, second_tree.right)
+        return left_same and right_same
