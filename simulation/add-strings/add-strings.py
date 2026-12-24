@@ -1,8 +1,6 @@
 # Add Strings (Simulation, Easy)
 # https://firecode.io/problems/py/add-strings?ref=gh
 
-BASE_TEN = 10
-
 class Solution:
     def add_strings(self, num1: str, num2: str) -> str:
         exponent = 0
