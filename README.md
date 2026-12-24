@@ -19,6 +19,7 @@
 | [Power of Two](https://firecode.io/problems/py/power-of-two?ref=gh) | Recursion | Easy | Python | [power-of-two.py](recursion/power-of-two/power-of-two.py) |
 | [Size of Binary Tree](https://firecode.io/firelogs/problems/33-find-the-size-of-the-binary-tree?ref=gh) | Recursion | Easy | Python | [size-of-binary-tree.py](recursion/size-of-binary-tree/size-of-binary-tree.py) |
 | [Valid Parentheses](https://firecode.io/solutions/valid-parentheses?ref=gh) | Recursion | Easy | Python | [valid-parentheses.py](recursion/valid-parentheses/valid-parentheses.py) |
+| [Add Strings](https://firecode.io/problems/py/add-strings?ref=gh) | Simulation | Easy | Python | [add-strings.py](simulation/add-strings/add-strings.py) |
 | [Averages of Subarrays of Size K](https://firecode.io/firelogs/problems/110-average-of-contiguous-subarrays?ref=gh) | Sliding window | Easy | Python | [averages-of-subarrays-of-size-k.py](sliding-window/averages-of-subarrays-of-size-k/averages-of-subarrays-of-size-k.py) |
 | [Contains Duplicate II](https://firecode.io/problems/py/contains-duplicate-ii?ref=gh) | Sliding window | Easy | Python | [contains-duplicate-ii.py](sliding-window/contains-duplicate-ii/contains-duplicate-ii.py) |
 | [Maximum Sum Subarray of Size K](https://firecode.io/firelogs/problems/111-maximum-sum-sub-array-of-size-k?ref=gh) | Sliding window | Easy | Python | [maximum-sum-subarray-of-size-k.py](sliding-window/maximum-sum-subarray-of-size-k/maximum-sum-subarray-of-size-k.py) |
