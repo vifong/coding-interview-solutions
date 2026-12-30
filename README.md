@@ -6,6 +6,7 @@
 |---|---|---|---|---|
 | [Best Time to Buy and Sell Stock](https://firecode.io/solutions/best-time-to-buy-and-sell-stock?ref=gh) | Array | Easy | Python | [best-time-to-buy-and-sell-stock.py](array/best-time-to-buy-and-sell-stock/best-time-to-buy-and-sell-stock.py) |
 | [Two Sum](https://firecode.io/solutions/two-sum?ref=gh) | Array | Easy | Python | [two-sum.py](array/two-sum/two-sum.py) |
+| [Letter Combinations of a Phone Number](https://firecode.io/firelogs/problems/164-phone-keypad-letter-combinations?ref=gh) | Backtracking | Easy | Python | [letter-combinations-of-a-phone-number.py](backtracking/letter-combinations-of-a-phone-number/letter-combinations-of-a-phone-number.py) |
 | [Binary Search](https://firecode.io/problems/py/logarithmic-target-locator?ref=gh) | Binary search | Easy | Python | [logarithmic-target-locator.py](binary-search/logarithmic-target-locator/logarithmic-target-locator.py) |
 | [First Bad Version](https://firecode.io/problems/py/first-bad-version?ref=gh) | Binary search | Easy | Python | [first-bad-version.py](binary-search/first-bad-version/first-bad-version.py) |
 | [Climbing Stairs](https://firecode.io/firelogs/problems/217-step-combinations-to-reach-the-summit?ref=gh) | Dynamic programming | Easy | Python | [climbing-stairs.py](dynamic-programming/climbing-stairs/climbing-stairs.py) |
