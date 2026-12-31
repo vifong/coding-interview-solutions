@@ -5,15 +5,21 @@ from typing import List
 
 class Solution:
     def move_zeroes(self, nums: List[int]) -> List[int]:
-        nextNonZero = 0
-        i = 0
-        while i < len(nums) and nextNonZero < len(nums):
-            while nextNonZero < len(nums) - 1 and nums[nextNonZero] == 0:
+        if len(nums) < 2:
+            return nums
+
+        for i in range(len(nums)):
+            # keep moving if not zero
+            if nums[i] != 0:
+                continue
+
+            # if zero, we start our non-zero search from i            
+            nextNonZero = i
+            while nextNonZero < len(nums) and nums[nextNonZero] == 0:
                 nextNonZero += 1
-            if nums[i] == 0:
+
+            if nextNonZero < len(nums):
                 nums[i] = nums[nextNonZero]
                 nums[nextNonZero] = 0
-            i += 1
-            nextNonZero += 1
-
+        
         return nums
