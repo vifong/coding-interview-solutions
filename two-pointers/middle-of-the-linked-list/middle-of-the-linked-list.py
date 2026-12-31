@@ -6,20 +6,14 @@ from ListNode import ListNode
 
 class Solution:
     def middle_node(self, head: Optional[ListNode]) -> Optional[ListNode]:
-        if not head :
-            return None
-
-        if not head.next:
+        if not head or not head.next:
             return head
 
-        # if not head.next.next:
-        #     return head.next
+        slow = head
+        fast = head.next
 
-        slow = head.next
-        fast = head.next.next
-
-        while fast and fast.next:
+        while fast.next and fast.next.next:
             slow = slow.next
             fast = fast.next.next
 
-        return slow
+        return slow.next
