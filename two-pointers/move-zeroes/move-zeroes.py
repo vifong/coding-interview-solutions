@@ -8,18 +8,10 @@ class Solution:
         if len(nums) < 2:
             return nums
 
-        for i in range(len(nums)):
-            # keep moving if not zero
-            if nums[i] != 0:
-                continue
+        write = 0
+        for read in range(len(nums)):
+            if nums[read] != 0:
+                nums[write], nums[read] = nums[read], nums[write]
+                write += 1
 
-            # if zero, we start our non-zero search from i            
-            nextNonZero = i
-            while nextNonZero < len(nums) and nums[nextNonZero] == 0:
-                nextNonZero += 1
-
-            if nextNonZero < len(nums):
-                nums[i] = nums[nextNonZero]
-                nums[nextNonZero] = 0
-        
         return nums
